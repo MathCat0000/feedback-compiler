@@ -1,5 +1,7 @@
 # Feedback Compiler
 
+[![Tests](https://github.com/MathCat0000/feedback-compiler/actions/workflows/tests.yml/badge.svg)](https://github.com/MathCat0000/feedback-compiler/actions/workflows/tests.yml)
+
 Feedback Compiler is a privacy-first local workspace for turning scattered team feedback into a reviewable next move.
 
 [Live demo](https://mathcat0000.github.io/feedback-compiler/?demo=public)
