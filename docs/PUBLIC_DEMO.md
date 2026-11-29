@@ -22,7 +22,7 @@ The replay does not call Ollama, does not require a model download and does not 
 The repository workflow publishes the static build at:
 
 ```text
-https://mathcat0000.github.io/feedback-compiler-week1/?demo=public
+https://mathcat0000.github.io/feedback-compiler/?demo=public
 ```
 
 The URL becomes available after the `Deploy public replay demo` GitHub Actions workflow succeeds. If GitHub Pages has not been enabled for the repository yet, open **Settings → Pages** and select **GitHub Actions** as the source, then re-run the workflow.
@@ -40,7 +40,7 @@ npm run demo:preview
 Open:
 
 ```text
-http://localhost:4173/feedback-compiler-week1/?demo=public
+http://localhost:4173/feedback-compiler/?demo=public
 ```
 
 For a root-path local preview instead, run `npm run demo:build` without `VITE_BASE` and open `http://localhost:4173/?demo=public`.
@@ -50,8 +50,8 @@ For a root-path local preview instead, run `npm run demo:build` without `VITE_BA
 The public replay is not the live model. To use the actual compiler:
 
 ```bash
-git clone https://github.com/MathCat0000/feedback-compiler-week1.git
-cd feedback-compiler-week1
+git clone https://github.com/MathCat0000/feedback-compiler.git
+cd feedback-compiler
 npm install --prefix demo
 npm run model:pull -- --model gemma4:e2b-it-qat
 npm run app

@@ -4,7 +4,7 @@ import syntheticDataset from "../../feedback_compiler_synthetic_dataset_v1.json"
 import heterogeneousCasebook from "../../fixtures/feedback_compiler_heterogeneous_v1.json";
 
 const MASCOT_SRC = `${import.meta.env.BASE_URL}mascot-signal-buddy.png`;
-const PUBLIC_REPO_URL = "https://github.com/MathCat0000/feedback-compiler-week1";
+const PUBLIC_REPO_URL = "https://github.com/MathCat0000/feedback-compiler";
 
 const SAMPLE_FEEDBACK = [
   { id: "C-014", source: "Client", format: "slack_thread", text: "The hero feels too tall on mobile. Can we reduce the top padding before Friday?" },
@@ -248,7 +248,7 @@ function PublicReplayNotice() {
     <h2 id="public-replay-title">This page is a replay.<br /><em>Live inference stays on your computer.</em></h2>
     <p className="public-demo-notice-lede">The page you are viewing uses synthetic inputs and a preserved result from a local run. It never contacts Ollama. To try the actual compiler, clone the repository and run Gemma 4 locally.</p>
     <div className="public-demo-steps" aria-label="How to run the live local version">
-      <div><span>01</span><strong>Clone the project</strong><code>git clone {PUBLIC_REPO_URL}</code><code>cd feedback-compiler-week1</code></div>
+      <div><span>01</span><strong>Clone the project</strong><code>git clone {PUBLIC_REPO_URL}</code><code>cd feedback-compiler</code></div>
       <div><span>02</span><strong>Install Ollama and Gemma 4</strong><code>npm install --prefix demo</code><code>npm run model:pull -- --model gemma4:e2b-it-qat</code></div>
       <div><span>03</span><strong>Start the local workspace</strong><code>npm run app</code><small>Open http://localhost:5173/#workspace</small></div>
     </div>
