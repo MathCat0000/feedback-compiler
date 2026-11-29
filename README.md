@@ -2,6 +2,8 @@
 
 Feedback Compiler is a privacy-first local workspace for turning scattered team feedback into a reviewable next move.
 
+[Live demo](https://mathcat0000.github.io/feedback-compiler/?demo=public)
+
 It is designed for the everyday situation in which the useful information is spread across short messages, email, meeting notes, support tickets, multilingual chat and transcript excerpts. The product keeps the original source attached while separating:
 
 - actions to carry out;

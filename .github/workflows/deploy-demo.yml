@@ -37,7 +37,7 @@ jobs:
       - name: Build static replay
         run: npm run build --prefix demo
         env:
-          VITE_BASE: /feedback-compiler-week1/
+          VITE_BASE: /feedback-compiler/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
